@@ -27,10 +27,10 @@ The list of assets is hardcoded, with the list at the time of writing available 
 |Ravencoin|           pRVN|
 |Bitcoin Cash|        pXBC|
 |Factom|              pFCT|
-|Binance Coin         pBNB|
-|Stellar              pXLM|
-|Cardano              pADA|
-|Monero               pXMR|
-|Dash                 pDASH|
-|Zcash                pZEC|
-|Decred               pDCR|
+|Binance Coin|         pBNB|
+|Stellar      |        pXLM|
+|Cardano       |       pADA|
+|Monero         |      pXMR|
+|Dash            |     pDASH|
+|Zcash            |    pZEC|
+|Decred            |   pDCR|
