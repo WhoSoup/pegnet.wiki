@@ -15,8 +15,8 @@ The list of assets is hardcoded, with the list at the time of writing available 
 |Hong Kong Dollar|    pHKD|
 |Korean Won|          pKRW|
 |Brazil Real|         pBRL|
-|Philippine Peso      pPHP|
-|Mexican Peso         pMXN|
+|Philippine Peso|      pPHP|
+|Mexican Peso|         pMXN|
 |Gold Troy Ounce|     pXAU|
 |Silver Troy Ounce|   pXAG|
 |Palladium Troy Ounce|pXPD|
