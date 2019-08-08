@@ -6,7 +6,7 @@ The probability of one hash being greater than X is ![(2^64 - X) / 2^64](http://
 
 # Effective Hash Rate
 
-Since our cutoff is the top 50 difficulties, we can calculate the EHC using the **minimum difficulty** of the top 50. The formula is:
+Since our cutoff is the top 50 difficulties, we can calculate the EHR using the **minimum difficulty** of the top 50. The formula is:
 ![EHR = (50 * 2^64) / (2^64 - min)](http://mathurl.com/render.cgi?%5Cmathtt%7BEHR%7D%20%3D%20%5Cfrac%7B%2850%20*%202%5E%7B64%7D%29%7D%7B%282%5E%7B64%7D%20-%20%5Cmathtt%7Bmin%7D%29%7D%5Cnocache)
 where *min* is the minimum difficulty of that block.
 
