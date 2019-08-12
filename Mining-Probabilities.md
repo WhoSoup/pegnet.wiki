@@ -2,7 +2,7 @@
 
 The difficulty is a pseudo-random number between 0 and 2^64-1. The probability `p` of a hash being exactly X is therefore ![1/2^64](http://mathurl.com/render.cgi?p%20%3D%20%5Cfrac%7B1%7D%7B2%5E%7B64%7D%7D%5Cnocache). This makes the math fairly straightforward.
 
-The probability of one hash being greater than X is ![(2^64 - X) / 2^64](http://mathurl.com/render.cgi?%5Cfrac%7B2%5E%7B64%7D-X%7D%7B2%5E%7B64%7D%7D%5Cnocache)
+The probability of one hash being greater than X is ![X / 2^64](http://mathurl.com/render.cgi?%5Cfrac%7BX%7D%7B2%5E%7B64%7D%7D%5Cnocache)
 
 # Effective Hash Rate
 
